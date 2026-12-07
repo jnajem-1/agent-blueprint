@@ -1,0 +1,5 @@
+title: Custom Agent Blueprint
+description: Build a domain-specific, agent-executable custom agent from scratch.
+theme: jekyll-theme-minimal
+exclude:
+  - LICENSE.txt
